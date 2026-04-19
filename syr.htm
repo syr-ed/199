@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+<title>高端定制范围 · 0-10身位可调</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://cdn.jsdelivr.net/npm/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet">
+<script>
+tailwind.config = {
+    theme: {
+        extend: {
+            colors: {
+                main: '#ff4500',
+                dark: '#121212',
+            },
+            animation: {
+                float: 'float 3s ease-in-out infinite',
+                shine: 'shine 2s infinite',
+                noticeScroll: 'noticeScroll 15s linear infinite',
+            },
+            keyframes: {
+                float: {
+                    '0%,100%': { transform: 'translateY(0)' },
+                    '50%': { transform: 'translateY(-6px)' },
+                },
+                shine: {
+                    '0%': { backgroundPosition: '200% 0' },
+                    '100%': { backgroundPosition: '-200% 0' },
+                },
+                noticeScroll: {
+                    '0%': { transform: 'translateX(100%)' },
+                    '100%': { transform: 'translateX(-100%)' },
+                }
+            }
+        }
+    }
+}
+</script>
+<style type="text/tailwindcss">
+@layer utilities {
+    .glass { @apply bg-white/80 backdrop-blur-lg; }
+    .btn { @apply w-full py-4 rounded-2xl font-bold text-lg shadow-lg active:scale-95 transition-all; }
+    .card { @apply glass rounded-3xl shadow-xl p-6 mb-5; }
+    .title { @apply text-2xl font-bold mb-3; }
+}
+</style>
+</head>
+<body class="bg-slate-100 min-h-screen pb-20">
+
+<!-- 手机专属公告栏（完美适配尺寸） -->
+<div class="bg-gradient-to-r from-red-600 to-main text-white py-3 overflow-hidden">
+  <div class="whitespace-nowrap animate-noticeScroll flex items-center gap-10">
+    <span>🔥 无需ROOT 0-10身位可调 小白一键即用</span>
+    <span>🔥 购买后加群领文件 专属客服包教包会</span>
+    <span>🔥 赛季永久更新 稳定不闪退 售后拉满</span>
+    <span>🔥 新人专享7.9元 限时低价 手慢无</span>
+  </div>
+</div>
+
+<!-- 顶部导航（仅保留头像） -->
+<header class="bg-gradient-to-r from-main to-orange-600 text-white p-5 sticky top-0 z-50 shadow-2xl">
+  <div class="flex items-center gap-4">
+    <img src="touxiang.jpg" class="w-16 h-16 rounded-full border-2 border-white/40 shadow-lg object-cover">
+    <div>
+      <h1 class="text-3xl font-black">高端定制范围</h1>
+      <p class="text-sm opacity-90">0-10身位可调 · 无需ROOT · 全机型稳定</p>
+    </div>
+  </div>
+</header>
+
+<main class="px-4 pt-5">
+
+<!-- 主宣传 -->
+<div class="card text-center">
+  <h2 class="text-[clamp(1.8rem,5vw,2.5rem)] font-black text-main">赛季最强 · 定制范围</h2>
+  <p class="text-lg text-gray-700 mt-2">0~10身位自由调节 | 精准稳定 | 丝滑不闪</p>
+  <div class="mt-4 text-sm font-bold text-green-600">✅ 安卓全机型通用 ✅ 真正无需ROOT ✅ 安装即用</div>
+</div>
+
+<!-- 双按钮 -->
+<div class="flex gap-3 mb-5">
+  <a href="https://new.kxtrl.cn/shop/291" target="_blank" class="btn bg-gradient-to-r from-main to-red-500 text-white animate-float">
+    <i class="fa fa-shopping-cart mr-1"></i> 立即购买
+  </a>
+  <a href="https://new.kxtrl.cn/shop/291" target="_blank" class="btn bg-white text-gray-800 border">
+    <i class="fa fa-list-alt mr-1"></i> 查询订单
+  </a>
+</div>
+
+<!-- 核心强大功能 -->
+<div class="card">
+  <h3 class="title flex items-center gap-2"><i class="fa fa-bolt text-main"></i> 核心高端功能</h3>
+  <div class="grid grid-cols-2 gap-4">
+    <div class="bg-orange-50 p-4 rounded-2xl text-center">
+      <i class="fa fa-sliders text-main text-2xl"></i>
+      <p class="font-bold mt-2">0-10身位调节</p>
+      <p class="text-xs text-gray-500">自由控制范围大小</p>
+    </div>
+    <div class="bg-orange-50 p-4 rounded-2xl text-center">
+      <i class="fa fa-crosshairs text-main text-2xl"></i>
+      <p class="font-bold mt-2">精准子弹范围</p>
+      <p class="text-xs text-gray-500">稳定命中不偏移</p>
+    </div>
+    <div class="bg-orange-50 p-4 rounded-2xl text-center">
+      <i class="fa fa-shield text-main text-2xl"></i>
+      <p class="font-bold mt-2">深度防闪优化</p>
+      <p class="text-xs text-gray-500">丝滑运行无卡顿</p>
+    </div>
+    <div class="bg-orange-50 p-4 rounded-2xl text-center">
+      <i class="fa fa-ban text-main text-2xl"></i>
+      <p class="font-bold mt-2">无需ROOT</p>
+      <p class="text-xs text-gray-500">直接安装就能用</p>
+    </div>
+  </div>
+</div>
+
+<!-- 八大优势 -->
+<div class="card">
+  <h3 class="title flex items-center gap-2"><i class="fa fa-crown text-main"></i> 八大独家优势</h3>
+  <div class="space-y-3 text-base">
+    <p class="flex items-center gap-3"><i class="fa fa-check-circle text-green-500 text-lg"></i> 0-10身位精准自定义</p>
+    <p class="flex items-center gap-3"><i class="fa fa-check-circle text-green-500 text-lg"></i> 纯文件注入 不改游戏数据</p>
+    <p class="flex items-center gap-3"><i class="fa fa-check-circle text-green-500 text-lg"></i> 零卡顿 零闪退 零闪屏</p>
+    <p class="flex items-center gap-3 font-bold text-green-600"><i class="fa fa-check-circle text-green-500 text-lg"></i> 无需ROOT 安装即用（核心卖点）</p>
+    <p class="flex items-center gap-3"><i class="fa fa-check-circle text-green-500 text-lg"></i> 游戏更新同步极速更新</p>
+    <p class="flex items-center gap-3"><i class="fa fa-check-circle text-green-500 text-lg"></i> 智能适配 自动压枪增强</p>
+    <p class="flex items-center gap-3"><i class="fa fa-check-circle text-green-500 text-lg"></i> 专业团队 长期售后</p>
+    <p class="flex items-center gap-3"><i class="fa fa-check-circle text-green-500 text-lg"></i> 低调稳定 安全使用</p>
+  </div>
+</div>
+
+<!-- 套餐价格（不变） -->
+<div class="card">
+  <h3 class="title text-center text-main">🔥 官方套餐价格表 🔥</h3>
+  <div class="space-y-4 mt-4">
+
+    <div class="border-2 border-green-500 rounded-2xl p-4 relative">
+      <div class="absolute -top-3 left-4 bg-green-500 text-white text-xs px-3 py-1 rounded-full font-bold">新人特惠</div>
+      <div class="flex justify-between">
+        <h4 class="font-bold text-lg">单定制范围</h4>
+        <div class="text-right">
+          <p class="text-gray-400 text-xs line-through">原价19.9元</p>
+          <p class="text-2xl font-black text-green-600">¥7.9</p>
+        </div>
+      </div>
+      <p class="text-sm text-gray-600 mt-1">0-10身位基础版 | 30天使用 | 无需ROOT</p>
+      <a href="https://new.kxtrl.cn/shop/291" class="btn mt-3 bg-green-500 text-white">立即抢购</a>
+    </div>
+
+    <div class="border border-gray-200 rounded-2xl p-4">
+      <div class="flex justify-between">
+        <h4 class="font-bold text-lg">基础定制范围</h4>
+        <p class="text-2xl font-black text-red-500">¥16.9</p>
+      </div>
+      <p class="text-sm text-gray-600 mt-1">全功能范围 | 30天使用 | 无需ROOT</p>
+      <a href="https://new.kxtrl.cn/shop/291" class="btn mt-3 bg-white border border-gray-300">立即购买</a>
+    </div>
+
+    <div class="border-2 border-main rounded-2xl p-4 relative">
+      <div class="absolute -top-3 right-4 bg-main text-white text-xs px-3 py-1 rounded-full font-bold animate-pulse">90%用户选择</div>
+      <div class="flex justify-between">
+        <h4 class="font-bold text-lg">包赛季畅玩</h4>
+        <p class="text-2xl font-black text-main">¥30.9</p>
+      </div>
+      <p class="text-sm text-gray-600 mt-1">赛季全程可用 | 免费更新 | 无需ROOT | 专属售后</p>
+      <a href="https://new.kxtrl.cn/shop/291" class="btn mt-3 bg-gradient-to-r from-main to-red-500 text-white">强烈推荐</a>
+    </div>
+
+    <div class="border-2 border-purple-600 rounded-2xl p-4">
+      <div class="flex justify-between">
+        <h4 class="font-bold text-lg text-purple-600">终身永久版</h4>
+        <p class="text-2xl font-black text-purple-600">¥59.9</p>
+      </div>
+      <p class="text-sm text-gray-600 mt-1">永久使用 | 永久更新 | 所有赛季通用 | 无需ROOT</p>
+      <a href="https://new.kxtrl.cn/shop/291" class="btn mt-3 bg-purple-600 text-white">一次购买 永久使用</a>
+    </div>
+
+  </div>
+</div>
+
+<!-- 安全保障 -->
+<div class="card bg-gradient-to-br from-orange-50 to-white">
+  <h3 class="title flex items-center gap-2"><i class="fa fa-lock text-main"></i> 安全保障承诺</h3>
+  <div class="space-y-2 text-sm text-gray-700">
+    <p>✅ 纯文件模式，不修改游戏底层，更安全更稳定</p>
+    <p>✅ 真正无需ROOT，不用复杂操作，小白也会用</p>
+    <p>✅ 版本实时更新，游戏更新第一时间同步</p>
+    <p>✅ 专业售后团队，全程指导安装使用</p>
+  </div>
+</div>
+
+<!-- 官方联系区（新链接已替换） -->
+<div class="card text-center">
+  <h3 class="title">官方联系通道</h3>
+  <p class="text-sm text-gray-500 mb-4">加好友咨询 | 进群领文件 | 售后指导</p>
+  <div class="space-y-3">
+    <a href="https://qm.qq.com/q/5n4qvPK4Ok" target="_blank" class="btn bg-black text-white"><i class="fa fa-user-plus mr-1"></i> 加我QQ好友</a>
+    <a href="https://qun.qq.com/universal-share/share?ac=1&authKey=xi%2B2V9B9aoY9qs8mHZ1AgYOMlAtTm4oYnyNmlB8qkpeMl0%2Bl%2FHawPg2jWL6lJNc8&busi_data=eyJncm91cENvZGUiOiIxMDYwMjUwNzQ0IiwidG9rZW4iOiIydVJSTzhtZWdzMks0cTNCdVcrV3lHOWdIV3IzTTNUTWwySlpLNlRDRGxxSU1ZYUZUcnRCOWtKbU1mS0R2Y25NIiwidWluIjoiMjY0MzQxMzI2NyJ9&data=5HtNbbobtw3SLTKHqJXNdrHGLje374-O-u6_jmIXFW8bOYxLyP87AtOxsfu5BJ8Wmh-xD23s3O1SCyyoqoJHbg&svctype=4&tempid=h5_group_info" target="_blank" class="btn bg-blue-500 text-white"><i class="fa fa-qq mr-1"></i> 橙子官方文件交流群1</a>
+  </div>
+</div>
+
+</main>
+
+<!-- 悬浮客服（超清大图标 一眼看懂） -->
+<div class="fixed bottom-6 right-6 z-40">
+  <button id="kefu" class="w-20 h-20 rounded-full bg-main text-white shadow-2xl flex flex-col items-center justify-center text-xl animate-float">
+    <i class="fa fa-comments text-3xl mb-1"></i>
+    <span class="text-xs font-bold">在线客服</span>
+  </button>
+</div>
+
+<!-- 客服弹窗（超清大白话） -->
+<div id="chat" class="fixed inset-0 bg-black/60 z-50 hidden flex items-center justify-center p-4">
+  <div class="bg-white w-full max-w-md rounded-3xl overflow-hidden shadow-2xl">
+    <div class="bg-main p-5 text-white flex justify-between items-center">
+      <div class="flex items-center gap-3">
+        <i class="fa fa-user-circle text-2xl"></i>
+        <p class="font-bold text-xl">专属人工客服</p>
+      </div>
+      <button id="close" class="w-10 h-10 rounded-full bg-white/20 flex items-center justify-center text-lg"><i class="fa fa-times"></i></button>
+    </div>
+    <div class="p-6 text-center space-y-5">
+      <div class="w-20 h-20 bg-main/10 rounded-full flex items-center justify-center mx-auto">
+        <i class="fa fa-headphones text-main text-4xl"></i>
+      </div>
+      <p class="text-xl font-bold text-gray-800">有问题直接问客服！</p>
+      <p class="text-base text-gray-600">购买后加群 → 联系管理员 → 领取文件+教程</p>
+      <p class="text-sm font-bold text-green-600">全程无需ROOT | 包教包会 | 售后无忧</p>
+    </div>
+  </div>
+</div>
+
+<script>
+// 客服开关
+kefu.onclick = ()=> chat.classList.remove('hidden')
+close.onclick = ()=> chat.classList.add('hidden')
+chat.onclick = e=> e.target===chat && chat.classList.add('hidden')
+</script>
+
+</body>
+</html>
